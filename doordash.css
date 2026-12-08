@@ -1,0 +1,16 @@
+body {padding: 0; margin: 0; font-family: sans-serifgo ;}
+.a {width: 100%; height: 900px; background-image: url('https://img.cdn4dd.com/cdn-cgi/image/fit=cover,format=auto,quality=60/https://cdn.doordash.com/managed/consumer/seo/home/hero_v3/hero_desktop.png');
+background-size: cover; padding-top: 20px; display: flex; flex-direction: column; align-items: center; gap: 0;}
+.b {width: 100%; display: flex; gap: 20px; padding-top: 20px; padding-right: 20px; justify-content: flex-end}
+.s {font-size: 40px; font-weight: 600; border-radius: 50px; background: white; background-color: red; border: 1px solid red; padding: 10px 20px; cursor: pointer;}
+.t {font-size: 40px; font-weight: 600; border-radius: 50px; background: white; color: grey; border: 1px solid; padding: 10px 20px; cursor: pointer;}
+.c {gap: 0; font-size: 40px; flex-direction: column; text-align: center; font-weight: 200; display: flex; color: white; justify-content: center; padding-top: 200px; align-items: center; margin-top: -5px;}
+.u {display: block; width: 180px; height: auto; margin-top: -10px; margin-bottom: 10px;}
+.v {letter-spacing: 2px;}
+.d {line-height: 1.1; margin-top: 12px; margin-bottom: 0; line-height: 1.1; color: white; text-align: center; font-weight: 900; display: flex; justify-content: center; width: 100%; font-size: 40px;}
+.e {color: white; margin-top: 6px; margin-bottom: 0; padding-top: 0; font-size: 25px;}
+.f {display: flex; align-items: center; background: white; border-radius: 50px; padding: 10px 20px; justify-content: space-between; width: 500px; max-width: 90%; margin-top: 20px; gap: 10px; height: 50px;}
+.f input {border: none; outline: none; background: transparent; font-size: 20px; flex: 1;}
+.g {border-radius: 50%; width: 45px; background: #eb1700; color: white; height: 45px; font-size: 22px; margin-left: auto; flex-shrink: 0;}
+.h {justify-content: center; align-items: center; width: 600px; max-width: 90%; height: auto; background: transparent !important; background-color: transparent; display: flex; gap: 10px; align-items: center; border-radius: 30%; margin-top: 15px; background: white; border: none; font-size: 20px; flex: 1;}
+.h button {background: white; color: black; border: none; border-radius: 50px; padding: 12px 18px; font-size: 20px; font-weight: 600; cursor: pointer; margin-bottom: 50%;}
